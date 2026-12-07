@@ -1,5 +1,3 @@
-# BeeGentle Bee Vacuum (Design A)
-
 **Turn a $20 handheld bug vacuum into a gentle bumble bee catcher with five small 3D-printed parts.**
 
 The bee goes in through a wide funnel and lands in a clear 50 mL tube. A stainless mesh disc at the back of the tube stops it from reaching the vacuum. Pull the tube out, cap both ends, and the bee is in a clear vial you can see through. Swap in a fresh tube and you're ready for the next one.

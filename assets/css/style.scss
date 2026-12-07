@@ -1,0 +1,10 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* Shorter header so more of the page shows above the fold */
+.page-header { padding: 1.5rem 2rem !important; }
+.project-name { font-size: 2.25rem !important; margin-top: 0 !important; margin-bottom: 0.25rem !important; }
+.project-tagline { font-size: 1.1rem !important; margin-bottom: 0.75rem !important; }
+.page-header .btn { padding: 0.4rem 0.9rem; font-size: 0.9rem; }
